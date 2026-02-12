@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mano Travel</title>
+
+<style>
+/* ===== RESET ===== */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    scroll-behavior:smooth;
+}
+a{text-decoration:none}
+
+/* ===== HEADER ===== */
+header{
+    background:#4bb6e8;
+    color:white;
+    padding:15px 20px;
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+}
+header b{font-size:22px}
+nav{float:right}
+nav a{
+    color:white;
+    margin-left:15px;
+}
+nav a:hover{color:yellow}
+.space{height:80px}
+
+/* ===== COMMON SECTION ===== */
+section{
+    min-height:100vh;
+    padding:80px 20px;
+}
+h1,h2{text-align:center;color:#0077b6}
+
+/* ===== HOME ===== */
+#home{
+    background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover;
+    color:white;
+}
+.home-box{
+    max-width:850px;
+    margin:auto;
+    background:rgba(0,0,0,0.6);
+    padding:35px;
+    border-radius:12px;
+    animation:fade 1.5s;
+}
+@keyframes fade{
+    from{opacity:0;transform:translateY(20px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+/* ===== DESTINATION ===== */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+.card{
+    background:white;
+    width:260px;
+    border-radius:12px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 12px 30px rgba(0,0,0,0.35);
+}
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+.card p{padding:10px}
+.book-btn{
+    display:inline-block;
+    margin-bottom:15px;
+    padding:8px 18px;
+    background:orange;
+    color:white;
+    border-radius:5px;
+}
+.book-btn:hover{background:darkorange}
+
+/* ===== PACKAGE ===== */
+.package{
+    width:260px;
+    border:2px solid #ccc;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    background:white;
+}
+.package:hover{border-color:orange}
+.best{
+    border-color:green;
+    background:#eaffea;
+}
+
+/* ===== CONTACT ===== */
+form{
+    max-width:420px;
+    margin:auto;
+    background:#f5f5f5;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+input,textarea,button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+button{
+    background:green;
+    color:white;
+    border:none;
+    font-size:16px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#4bb6e8;
+    color:white;
+    text-align:center;
+    padding:12px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <b>Mano Travel</b>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destination">Destination</a>
+        <a href="#package">Package</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<div class="space"></div>
+
+<!-- ===== HOME (FULL HOME PAGE FEEL) ===== -->
+<section id="home">
+    <div class="home-box">
+        <h1>Welcome to Mano Travel</h1>
+        <p>
+            Mano Travel is your trusted travel partner.  
+            We help you explore beautiful countries around the world with comfort and safety.
+        </p>
+        <p>
+            Our services include international travel, hotel booking,
+            flight booking, and guided tours.
+        </p>
+        <p>
+            Click Destination to explore countries,  
+            Package to see prices,  
+            Contact to book your journey.
+        </p>
+    </div>
+</section>
+
+<!-- ===== DESTINATION (FULL DESTINATION PAGE FEEL) ===== -->
+<section id="destination">
+    <h2>Explore Countries</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da">
+            <p><b>India</b><br>Culture, temples & tradition</p>
+            <a href="#package" class="book-btn">Book Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29">
+            <p><b>America</b><br>Modern cities & landmarks</p>
+            <a href="#package" class="book-btn">Book Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c">
+            <p><b>Japan</b><br>Technology & culture</p>
+            <a href="#package" class="book-btn">Book Now</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== PACKAGE (FULL PACKAGE PAGE FEEL) ===== -->
+<section id="package">
+    <h2>Travel Packages</h2>
+
+    <div class="cards">
+
+        <div class="package">
+            <b>Basic</b>
+            <p>₹40,000</p>
+            <p>Flight + Hotel</p>
+        </div>
+
+        <div class="package best">
+            <b>Premium</b>
+            <p>₹80,000</p>
+            <p>Flight + Hotel + Guide</p>
+        </div>
+
+        <div class="package">
+            <b>Luxury</b>
+            <p>₹1,50,000</p>
+            <p>All Inclusive</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== CONTACT (FULL CONTACT PAGE FEEL) ===== -->
+<section id="contact">
+    <h2>Contact Mano Travel</h2>
+
+    <form>
+        <p><b>Name:</b> Mano</p>
+        <p><b>Phone:</b> 9876543210</p>
+        <p><b>Email:</b> manotravel@gmail.com</p>
+
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Subject / Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    © 2026 Mano Travel | All Rights Reserved
+</footer>
+
+</body>
+</html>
